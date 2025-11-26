@@ -1,0 +1,614 @@
+[
+	{
+		"keyword": "solo learn",
+		"popularity": 9,
+		"competitiveness": 50,
+		"total": 227
+	},
+	{
+		"keyword": "learn to code",
+		"popularity": 9,
+		"competitiveness": 77,
+		"total": 216
+	},
+	{
+		"keyword": "jupyter",
+		"popularity": 8,
+		"competitiveness": 70,
+		"total": 71
+	},
+	{
+		"keyword": "ultralight",
+		"popularity": 5,
+		"competitiveness": 88,
+		"total": 98
+	},
+	{
+		"keyword": "python 2",
+		"popularity": 5,
+		"competitiveness": 86,
+		"total": 199
+	},
+	{
+		"keyword": "python program",
+		"popularity": 5,
+		"competitiveness": 90,
+		"total": 208
+	},
+	{
+		"keyword": "python 3",
+		"popularity": 5,
+		"competitiveness": 80,
+		"total": 202
+	},
+	{
+		"keyword": "python list",
+		"popularity": 5,
+		"competitiveness": 84,
+		"total": 196
+	},
+	{
+		"keyword": "pyhon",
+		"popularity": 5,
+		"competitiveness": null,
+		"total": 193
+	},
+	{
+		"keyword": "pycharm",
+		"popularity": 6,
+		"competitiveness": 69,
+		"total": 217
+	},
+	{
+		"keyword": "python console",
+		"popularity": 5,
+		"competitiveness": 87,
+		"total": 210
+	},
+	{
+		"keyword": "python lesson",
+		"popularity": 5,
+		"competitiveness": 84,
+		"total": 204
+	},
+	{
+		"keyword": "python guide",
+		"popularity": 5,
+		"competitiveness": 87,
+		"total": 201
+	},
+	{
+		"keyword": "pythonista",
+		"popularity": 5,
+		"competitiveness": 94,
+		"total": 188
+	},
+	{
+		"keyword": "python programming",
+		"popularity": 5,
+		"competitiveness": 82,
+		"total": 208
+	},
+	{
+		"keyword": "python online",
+		"popularity": 5,
+		"competitiveness": 64,
+		"total": 202
+	},
+	{
+		"keyword": "пайтон",
+		"popularity": 5,
+		"competitiveness": 55,
+		"total": 224
+	},
+	{
+		"keyword": "pythons",
+		"popularity": 5,
+		"competitiveness": 73,
+		"total": 192
+	},
+	{
+		"keyword": "python anywhere",
+		"popularity": 5,
+		"competitiveness": 86,
+		"total": 197
+	},
+	{
+		"keyword": "Python Manual",
+		"popularity": 5,
+		"competitiveness": 89,
+		"total": 204
+	},
+	{
+		"keyword": "anaconda python",
+		"popularity": 5,
+		"competitiveness": 85,
+		"total": 187
+	},
+	{
+		"keyword": "learning python",
+		"popularity": 5,
+		"competitiveness": 67,
+		"total": 217
+	},
+	{
+		"keyword": "python language",
+		"popularity": 5,
+		"competitiveness": 90,
+		"total": 205
+	},
+	{
+		"keyword": "питон",
+		"popularity": 5,
+		"competitiveness": 66,
+		"total": 224
+	},
+	{
+		"keyword": "python anaconda",
+		"popularity": 5,
+		"competitiveness": 83,
+		"total": 191
+	},
+	{
+		"keyword": "ide python",
+		"popularity": 5,
+		"competitiveness": 64,
+		"total": 214
+	},
+	{
+		"keyword": "python code",
+		"popularity": 5,
+		"competitiveness": 61,
+		"total": 211
+	},
+	{
+		"keyword": "python 3 coding",
+		"popularity": 5,
+		"competitiveness": 85,
+		"total": 209
+	},
+	{
+		"keyword": "program python",
+		"popularity": 5,
+		"competitiveness": 83,
+		"total": 209
+	},
+	{
+		"keyword": "online python",
+		"popularity": 5,
+		"competitiveness": 83,
+		"total": 215
+	},
+	{
+		"keyword": "python course",
+		"popularity": 5,
+		"competitiveness": 69,
+		"total": 208
+	},
+	{
+		"keyword": "code python",
+		"popularity": 5,
+		"competitiveness": 55,
+		"total": 211
+	},
+	{
+		"keyword": "programming python",
+		"popularity": 5,
+		"competitiveness": 83,
+		"total": 210
+	},
+	{
+		"keyword": "python academy",
+		"popularity": 5,
+		"competitiveness": 90,
+		"total": 208
+	},
+	{
+		"keyword": "python courses",
+		"popularity": 5,
+		"competitiveness": 67,
+		"total": 207
+	},
+	{
+		"keyword": "python ide",
+		"popularity": 6,
+		"competitiveness": 88,
+		"total": 228
+	},
+	{
+		"keyword": "academy python",
+		"popularity": 5,
+		"competitiveness": 83,
+		"total": 211
+	},
+	{
+		"keyword": "learn python",
+		"popularity": 9,
+		"competitiveness": 74,
+		"total": 222
+	},
+	{
+		"keyword": "coding python",
+		"popularity": 6,
+		"competitiveness": 58,
+		"total": 214
+	},
+	{
+		"keyword": "python compiler",
+		"popularity": 5,
+		"competitiveness": 68,
+		"total": 227
+	},
+	{
+		"keyword": "python learn",
+		"popularity": 5,
+		"competitiveness": 49,
+		"total": 214
+	},
+	{
+		"keyword": "python for beginners",
+		"popularity": 5,
+		"competitiveness": 68,
+		"total": 210
+	},
+	{
+		"keyword": "python coding",
+		"popularity": 5,
+		"competitiveness": 78,
+		"total": 223
+	},
+	{
+		"keyword": "python interpreter",
+		"popularity": 5,
+		"competitiveness": 84,
+		"total": 208
+	},
+	{
+		"keyword": "replit",
+		"popularity": 51,
+		"competitiveness": 98,
+		"total": 234
+	},
+	{
+		"keyword": "python learning",
+		"popularity": 5,
+		"competitiveness": 65,
+		"total": 224
+	},
+	{
+		"keyword": "learn coding python",
+		"popularity": 5,
+		"competitiveness": 64,
+		"total": 210
+	},
+	{
+		"keyword": "python flash",
+		"popularity": 5,
+		"competitiveness": 61,
+		"total": 184
+	},
+	{
+		"keyword": "learn python offline",
+		"popularity": 5,
+		"competitiveness": 25,
+		"total": 218
+	},
+	{
+		"keyword": "python playground",
+		"popularity": 5,
+		"competitiveness": 87,
+		"total": 208
+	},
+	{
+		"keyword": "repliy",
+		"popularity": 5,
+		"competitiveness": 91,
+		"total": 233
+	},
+	{
+		"keyword": "python learn to code",
+		"popularity": 5,
+		"competitiveness": 59,
+		"total": 209
+	},
+	{
+		"keyword": "learnpython",
+		"popularity": 5,
+		"competitiveness": 54,
+		"total": 222
+	},
+	{
+		"keyword": "learn to code python",
+		"popularity": 5,
+		"competitiveness": 65,
+		"total": 211
+	},
+	{
+		"keyword": "learn python coding",
+		"popularity": 5,
+		"competitiveness": 69,
+		"total": 214
+	},
+	{
+		"keyword": "python learn coding",
+		"popularity": 5,
+		"competitiveness": 61,
+		"total": 207
+	},
+	{
+		"keyword": "python snippet",
+		"popularity": 5,
+		"competitiveness": 82,
+		"total": 203
+	},
+	{
+		"keyword": "python coding lessons",
+		"popularity": 5,
+		"competitiveness": 46,
+		"total": 208
+	},
+	{
+		"keyword": "compiler python",
+		"popularity": 5,
+		"competitiveness": 87,
+		"total": 216
+	},
+	{
+		"keyword": "python interview",
+		"popularity": 5,
+		"competitiveness": 64,
+		"total": 208
+	},
+	{
+		"keyword": "learn pyrhon",
+		"popularity": 5,
+		"competitiveness": 51,
+		"total": 220
+	},
+	{
+		"keyword": "python tutor",
+		"popularity": 5,
+		"competitiveness": 81,
+		"total": 213
+	},
+	{
+		"keyword": "learn ython",
+		"popularity": 5,
+		"competitiveness": null,
+		"total": 220
+	},
+	{
+		"keyword": "learn machine learning python",
+		"popularity": 5,
+		"competitiveness": 72,
+		"total": 218
+	},
+	{
+		"keyword": "python%20ide",
+		"popularity": 5,
+		"competitiveness": null,
+		"total": 207
+	},
+	{
+		"keyword": "python editor",
+		"popularity": 14,
+		"competitiveness": 95,
+		"total": 219
+	},
+	{
+		"keyword": "len python",
+		"popularity": 5,
+		"competitiveness": 84,
+		"total": 211
+	},
+	{
+		"keyword": "python mentor",
+		"popularity": 5,
+		"competitiveness": 86,
+		"total": 219
+	},
+	{
+		"keyword": "online%20python",
+		"popularity": 5,
+		"competitiveness": 71,
+		"total": 215
+	},
+	{
+		"keyword": "python%203",
+		"popularity": 5,
+		"competitiveness": null,
+		"total": 212
+	},
+	{
+		"keyword": "python%20compiler",
+		"popularity": 5,
+		"competitiveness": 75,
+		"total": 212
+	},
+	{
+		"keyword": "python lang",
+		"popularity": 5,
+		"competitiveness": 83,
+		"total": 221
+	},
+	{
+		"keyword": "print given size",
+		"popularity": 5,
+		"competitiveness": 52,
+		"total": 230
+	},
+	{
+		"keyword": "learn%20python",
+		"popularity": 5,
+		"competitiveness": 64,
+		"total": 221
+	},
+	{
+		"keyword": "python game",
+		"popularity": 5,
+		"competitiveness": null,
+		"total": 210
+	},
+	{
+		"keyword": "pandas python",
+		"popularity": 5,
+		"competitiveness": 87,
+		"total": 155
+	},
+	{
+		"keyword": "python open",
+		"popularity": 5,
+		"competitiveness": 84,
+		"total": 124
+	},
+	{
+		"keyword": "python%20coding",
+		"popularity": 5,
+		"competitiveness": 57,
+		"total": 214
+	},
+	{
+		"keyword": "python requests",
+		"popularity": null,
+		"competitiveness": 77,
+		"total": 205
+	},
+	{
+		"keyword": "python%20editor",
+		"popularity": 5,
+		"competitiveness": 89,
+		"total": 212
+	},
+	{
+		"keyword": "matplotlib",
+		"popularity": 5,
+		"competitiveness": 76,
+		"total": 156
+	},
+	{
+		"keyword": "numpy",
+		"popularity": 5,
+		"competitiveness": 93,
+		"total": 120
+	},
+	{
+		"keyword": "pydroid",
+		"popularity": 5,
+		"competitiveness": 61,
+		"total": 230
+	},
+	{
+		"keyword": "beautifulsoup",
+		"popularity": 5,
+		"competitiveness": 75,
+		"total": 212
+	},
+	{
+		"keyword": "learn programming",
+		"popularity": 5,
+		"competitiveness": 68,
+		"total": 200
+	},
+	{
+		"keyword": "leetcode\\",
+		"popularity": 5,
+		"competitiveness": 57,
+		"total": 227
+	},
+	{
+		"keyword": "coding ide",
+		"popularity": 5,
+		"competitiveness": 74,
+		"total": 231
+	},
+	{
+		"keyword": "repli",
+		"popularity": 5,
+		"competitiveness": 60,
+		"total": 206
+	},
+	{
+		"keyword": "sqlalchemy",
+		"popularity": null,
+		"competitiveness": 75,
+		"total": 209
+	},
+	{
+		"keyword": "programming intro",
+		"popularity": 5,
+		"competitiveness": 62,
+		"total": 211
+	},
+	{
+		"keyword": "learncode",
+		"popularity": 5,
+		"competitiveness": 59,
+		"total": 211
+	},
+	{
+		"keyword": "learning code",
+		"popularity": 5,
+		"competitiveness": 44,
+		"total": 207
+	},
+	{
+		"keyword": "learn coding",
+		"popularity": 5,
+		"competitiveness": 69,
+		"total": 216
+	},
+	{
+		"keyword": "codeing",
+		"popularity": 5,
+		"competitiveness": 45,
+		"total": 235
+	},
+	{
+		"keyword": "learn to code free",
+		"popularity": 5,
+		"competitiveness": 45,
+		"total": 230
+	},
+	{
+		"keyword": "code ide",
+		"popularity": 5,
+		"competitiveness": 74,
+		"total": 224
+	},
+	{
+		"keyword": "Beginner Coding",
+		"popularity": 5,
+		"competitiveness": 56,
+		"total": 224
+	},
+	{
+		"keyword": "learn node",
+		"popularity": 5,
+		"competitiveness": 49,
+		"total": 213
+	},
+	{
+		"keyword": "leetcode",
+		"popularity": 9,
+		"competitiveness": 98,
+		"total": 235
+	},
+	{
+		"keyword": "nocode editor",
+		"popularity": 5,
+		"competitiveness": 52,
+		"total": 224
+	},
+	{
+		"keyword": "coding beginner",
+		"popularity": 5,
+		"competitiveness": 56,
+		"total": 222
+	},
+	{
+		"keyword": "python sleep",
+		"popularity": null,
+		"competitiveness": 54,
+		"total": 223
+	}
+]
